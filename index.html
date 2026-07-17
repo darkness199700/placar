@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap" rel="stylesheet">
+
+    <title>placar</title>
+</head>
+<body>
+<h1>Placar</h1>
+<section id="tela-placar">
+    <div id="placar-esq">
+        <button class="bt-placar" onclick="incrementaresquerda()">
+            <img class="icone-placar" src="img/stash--angle-up-duotone.svg" alt="">  
+        </button>
+        <p id="valor-esq">0</p>
+        <button class="bt-placar" onclick="decrementaresquerda()">
+            <img class="icone-placar" src="img/stash--angle-down-duotone.svg" alt="">
+        </button>
+        
+    </div>
+    <div id="placar-meio">
+        <p id="cronometro"></p>
+        <button id="bt-play" onclick="acionarCronometro()" >play</button>
+        <p id="x">x</p>
+        <button id="bt-reset" onclick="resetar()">
+            <img id="icone-reset" src="img/bx--reset.svg" alt="">
+        </button>
+    </div>
+    <div id="placar-dir">
+        <button class="bt-placar" onclick="incrementardireita()">
+            <img class="icone-placar" src="img/stash--angle-up-duotone.svg" alt="">
+        </button>
+        <p id="valor-dir">0</p>
+        <button class="bt-placar" onclick="decrementardireita()">
+            <img class="icone-placar" src="img/stash--angle-down-duotone.svg" alt="">
+        </button>
+    </div>
+
+
+</section>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,118 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+     font-family: "Black Ops One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+    /* CSS HEX */
+--graphite: #353535ff;
+--stormy-teal: #3c6e71ff;
+--white: #ffffffff;
+--alabaster-grey: #d9d9d9ff;
+--yale-blue: #284b63ff;
+/* CSS HEX */
+--dark-amethyst: #231942ff;
+--dusty-grape: #5e548eff;
+--amethyst-smoke: #9f86c0ff;
+--lilac: #be95c4ff;
+--pink-orchid: #e0b1cbff;
+
+}
+body{
+    background-color: var(--dark-amethyst);
+    color: var(--white);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+
+}
+
+h1{
+    width: 100vw;
+    background-color: var(--dusty-grape);
+ text-align: center;
+ padding: 20px;
+
+}
+
+#tela-placar{
+    background-color: var(--graphite);
+    width: 90%;
+    height: 70vh;
+    margin: 20px;
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 20px;
+    box-shadow: 0 0 10px var(--lilac);
+
+}
+#placar-esq, #placar-dir{
+    background-color: var(--amethyst-smoke);
+    height: 80%;
+    width: 30%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 250px;
+
+     border-radius: 20px;
+    box-shadow: 0 0 10px var(--lilac);
+
+
+}
+#x{
+    font-size: 200px;
+
+}
+
+#cronometro{
+    font-size: 80px;
+}
+
+#placar-meio{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.icone-placar{
+    width: 100px;
+
+}
+
+.bt-placar{
+    width: 80%;
+    border-radius: 25px;
+    background-color: var(--amethyst-smoke);
+    border: none;
+}
+.bt-placar:hover{
+    box-shadow: 0 0 20px var(--white);
+   
+
+}
+
+#icone-reset{
+    width: 80px;
+    background-color: var(--graphite);
+    
+}
+
+#bt-reset{
+    border: none;
+    background-color: var(--graphite);
+
+}
+
+
+
+
